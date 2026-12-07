@@ -1,0 +1,57 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "TG",
+  "name": "Togo"
+ },
+ "at": "2026-12-07T19:19:47Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 37117,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12549,
+   "bytes": 899780,
+   "south": 6.1122,
+   "north": 6.2054
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12796,
+   "bytes": 899725,
+   "south": 6.2054,
+   "north": 7.5244
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11772,
+   "bytes": 801465,
+   "south": 7.5243,
+   "north": 11.1355
+  }
+ ],
+ "bytes": 2600970,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 1891,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 1891,
+    "bytes": 125032,
+    "south": 6.12,
+    "north": 11.1177
+   }
+  ],
+  "bytes": 125032,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-tg",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 3816
+}

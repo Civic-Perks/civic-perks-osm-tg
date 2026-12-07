@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.34,"west":0.74,"north":10.35,"east":0.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1300556860",10.34707,0.7489,"marché","landuse/retail"],["node/12046225309",10.34725,0.74893,"","amenity/marketplace"]]}
